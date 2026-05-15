@@ -8,10 +8,10 @@ import {
 
 // import theme from "./theme";
 
-import Sidebar from "../components/AuthMiniSidebar";
+import Sidebar from "@/components/AuthMiniSidebar";
 
 import ProtectedRoute
-from ".././components/routes/ProtectedRoute";
+from "@/components/routes/ProtectedRoute";
 
 export default function SuperAdminLayout({
   children,

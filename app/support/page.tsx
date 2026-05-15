@@ -12,7 +12,7 @@ import Cookies
   from "js-cookie";
 
 import socket
-  from "../lib/socket";
+  from "@/lib/socket";
 
 export default function SupportPage() {
 

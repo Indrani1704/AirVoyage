@@ -1,7 +1,7 @@
 "use client";
 
 import SeatMap
-  from "../components/seat/SeatMap";
+  from "@/components/seat/SeatMap";
 
 export default function SeatPage() {
 
